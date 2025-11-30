@@ -1,0 +1,88 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+/* Calculator container */
+#calculator-container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    max-width: 350px;
+    width: 90%;
+}
+
+/* Heading */
+#calculator-container h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input fields */
+input[type="number"] {
+    margin: 10px 0;
+    padding: 10px;
+    width: calc(100% - 22px);
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Buttons container */
+#buttons {
+    margin-top: 15px;
+}
+
+/* Operation buttons */
+button {
+    padding: 12px 20px;
+    margin: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Result display */
+#result {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 400px) {
+    input[type="number"] {
+        width: 100%;
+    }
+
+    button {
+        width: 45%;
+        margin: 5px 2%;
+    }
+}
+@media (max-width: 300px) {
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}   
